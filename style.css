@@ -1,0 +1,172 @@
+    /* ==================================== */
+    /* 1. STYLING DASAR DAN FONDASI HALAMAN */
+    /* ==================================== */
+
+    body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        /*background-color: #fce4ec; Warna pink muda ceria */
+        color: #4a148c; /* Warna ungu tua */
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        /* == LATAR BELAKANG KEREN (ANIMASI) == */
+        background: linear-gradient(-45deg, #fce4ec, #ffcdd2, #e1bee7, #c5cae9);
+        background-size: 400% 400%; /* Membuat gradien sangat besar */
+        animation: backgroundMovement 15s ease infinite; /* Terapkan animasi */
+    }
+
+    /* WADAH UTAMA: Membatasi lebar konten agar tidak terlalu lebar di monitor besar */
+    .container {
+        max-width: 900px; /* Lebar maksimal konten utama */
+        margin: 20px auto; /* Tengahkandan beri jarak atas/bawah */
+        padding: 0 15px;
+        box-sizing: border-box;
+        text-align: center; 
+    }
+
+    /* Penyesuaian header */
+    header {
+        margin: 12px 0;
+        padding: 5px;
+        width: 100%; /* Agar header tetap full-width */
+    }
+
+    /* Membatasi lebar teks paragraf di header */
+    header p {
+        max-width: 600px;
+        margin: 10px auto 10px auto;
+        font-size: 1.2em;
+    }
+
+    /* ==================================== */
+    /* 2. STYLING COUNTDOWN */
+    /* ==================================== */
+
+    #countdown-section {
+        margin: 20px 0;
+        padding: 20px;
+    }
+
+    #countdown-timer {
+        display: flex;
+        gap: 15px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .time-box {
+        background-color: #ff80ab; /* Warna pink cerah */
+        color: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        font-size: 1.2em;
+    }
+
+    .time-box span {
+        display: block;
+        font-size: 3em;
+        font-weight: bold;
+    }
+
+    /* ==================================== */
+    /* 3. STYLING KARTU UCAPAN TUNGGAL (DI DALAM GALERI AIB) */
+    /* ==================================== */
+
+    /* Styling untuk kartu ucapan tunggal di dalam aib-gallery */
+    .wish-card-single {
+        background-color: #fff;
+        padding: 30px; /* Padding lebih besar agar terasa lapang */
+        border-radius: 15px; /* Border radius sesuai gambar */
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        margin-top: 30px; /* Jarak dari galeri foto */
+        width: 90%; /* Ikuti lebar container aib-gallery */
+        max-width: 600px; /* Batasi lebar maksimal agar tidak terlalu lebar */
+        margin-left: auto; /* Tengahkankartu */
+        margin-right: auto;
+        text-align: center; /* Tengahkante ks di dalam kartu */
+    }
+
+    .wish-card-single h3 {
+        margin-top: 0;
+        color: #4a148c;
+        margin-bottom: 10px;
+    }
+
+    .wish-card-single p {
+        margin-bottom: 10px;
+        line-height: 1.6; /* Spasi baris agar lebih mudah dibaca */
+    }
+
+
+    /* ==================================== */
+    /* 4. STYLING FOTO AIB DAN UMUM */
+    /* ==================================== */
+
+    #aib-gallery {
+        padding: 20px;
+        background-color: #fff;
+        border-radius: 15px;
+        box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+        margin-top: 30px;
+        width: 90%; 
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .photo-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    .photo-container img {
+        width: 100%;
+        height: 150px; 
+        object-fit: cover;
+        border-radius: 8px;
+        border: 3px solid #ff80ab;
+        filter: blur(2px); 
+        transition: filter 0.5s;
+    }
+
+    .visible .photo-container img {
+        filter: none; 
+    }
+
+    /* Tombol kejutan */
+    #birthday-message button {
+        background-color: #4a148c;
+        color: white;
+        border: none;
+        padding: 10px 20px;
+        font-size: 1.1em;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-top: 15px;
+        transition: background-color 0.3s;
+    }
+
+    #birthday-message button:hover {
+        background-color: #7b1fa2;
+    }
+
+    /* Kelas tersembunyi */
+    .hidden {
+        display: none;
+    }
+
+    @keyframes backgroundMovement {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
